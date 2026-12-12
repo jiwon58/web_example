@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="지원의 작업과 프로젝트를 소개하는 포트폴리오 데모입니다.">
+  <meta name="theme-color" content="#f8f6ef">
+  <title>Jiwon — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#top" aria-label="Jiwon 홈">Jiwon<span>.</span></a>
+    <nav aria-label="주 메뉴">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="works.html">Works</a>
+      <a href="cv.html">CV</a>
+      <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow" lang="en"><span class="marker"></span> Personal portfolio</p>
+        <h1 id="hero-title" lang="en">Jiwon<span>.</span></h1>
+        <p class="intro">익숙한 재료의 표면과 빛을 관찰하고,<br class="wide-break"> 그 안에서 발견한 장면을 기록합니다.</p>
+        <a class="text-link" href="#work">작업 보기 <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="featured" tabindex="0" aria-describedby="featured-description">
+        <div class="featured-image">
+          <img src="assets/paper-study.jpg" width="1536" height="1024" alt="따뜻한 빛을 받은 곡선 형태의 한지 설치 작업" fetchpriority="high">
+          <div class="featured-overlay">
+            <p class="featured-title" aria-hidden="true">빛의 형태</p>
+            <p id="featured-description">한지를 둥글게 휘어 걸고, 빛이 종이 섬유를 지나며 만드는 밝기와 그림자를 사진에 담았습니다.</p>
+          </div>
+        </div>
+        <figcaption>
+          <span><em lang="en">The Shape of Light</em><span class="caption-divider"> / </span>빛의 형태</span>
+          <span lang="en">Paper Study · 2026</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="work" class="page-section" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title" lang="en">Selected work</h2>
+        <p>작업 모음</p>
+      </div>
+      <div class="work-grid">
+        <article>
+          <button class="project" type="button" data-description="곡선으로 휜 한지에 빛을 비추고, 섬유 사이를 통과한 빛이 표면에서 어떻게 달라지는지 기록한 작업입니다.">
+            <img src="assets/paper-study.jpg" width="1536" height="1024" alt="" loading="lazy">
+            <span class="project-caption">
+              <span><span class="project-title">빛의 형태</span><span class="project-meta">한지 설치 · 2026</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </span>
+          </button>
+        </article>
+        <article>
+          <button class="project" type="button" data-description="손으로 빚은 두 도자 형태를 포개어 무게와 균형을 살펴봅니다. 거친 표면에 빛이 닿는 부분과 그림자가 남는 부분을 사진에 담았습니다.">
+            <img src="assets/ceramic-study.jpg" width="1254" height="1254" alt="" loading="lazy">
+            <span class="project-caption">
+              <span><span class="project-title">고요한 균형</span><span class="project-meta">도자 오브제 · 2026</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </span>
+          </button>
+        </article>
+        <article>
+          <button class="project" type="button" data-description="서로 다른 농도의 리넨을 겹쳐 걸고, 오후 빛이 지나가는 동안 천의 결을 따라 색과 그림자가 달라지는 모습을 관찰했습니다.">
+            <img src="assets/linen-study.jpg" width="1254" height="1254" alt="" loading="lazy">
+            <span class="project-caption">
+              <span><span class="project-title">겹쳐진 오후</span><span class="project-meta">텍스타일 사진 · 2025</span></span>
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </span>
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="page-section info-section" aria-labelledby="about-title">
+      <h2 id="about-title" lang="en">About</h2>
+      <div class="info-copy">
+        <p>안녕하세요, 지원입니다. 일상에서 만나는 재료를 관찰하고, 빛에 따라 달라지는 표면을 사진과 오브제로 기록합니다.</p>
+        <p class="muted">이 페이지의 소개와 작업 이미지는 포트폴리오 데모를 위한 샘플입니다.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="page-section info-section" aria-labelledby="contact-title">
+      <h2 id="contact-title" lang="en">Contact</h2>
+      <div class="info-copy">
+        <p>프로젝트와 협업 문의는 이메일로 보내주세요.</p>
+        <a class="text-link" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <small>© 2026 Jiwon</small>
+    <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog id="project-detail" aria-labelledby="detail-title">
+    <form method="dialog" class="dialog-actions"><button type="submit" autofocus>닫기 <span aria-hidden="true">×</span></button></form>
+    <img class="detail-image" alt="">
+    <div class="detail-copy">
+      <p class="eyebrow detail-meta"></p>
+      <h2 id="detail-title"></h2>
+      <p class="detail-description"></p>
+    </div>
+  </dialog>
+</body>
+</html>
